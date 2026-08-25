@@ -1,0 +1,11 @@
+*.csv
+!sample.csv
+*.json
+*.parquet
+*.xlsx
+*.zip
+.env
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
